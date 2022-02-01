@@ -1,4 +1,4 @@
-[<Back to wiki top<](liinnnkkk)
+[<Back to wiki top<](https://github.com/cooper-ece-366/anna-lucia-jiyoon-seyun/wiki)
 
 # Business Outcomes
 ## User Requirements ('what' part of the program)
@@ -23,8 +23,9 @@ there is going to be lot of requirements so label them to track (create taxonomy
 * 
 
 # Use Case (functional req can be broken down into use case)
-* (have the labelling), refer to functional req
-** Assumption(s)
+* (have the labelling), refer to functional req -> link label of use case <br>
+** Assumption(s) <br>
+** [Link to definition page:](lliiiinnnnkkkk) <br>
 
 # User Stories (<AGILE BACKLOG>
 * (label), refer to use case -> what we need to do for the use case thing to happen
