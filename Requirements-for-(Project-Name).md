@@ -1,3 +1,5 @@
+[<Back to wiki top<](liinnnkkk)
+
 # Business Outcomes
 ## User Requirements ('what' part of the program)
 
@@ -26,5 +28,6 @@ there is going to be lot of requirements so label them to track (create taxonomy
 
 # User Stories (<AGILE BACKLOG>
 * (label), refer to use case -> what we need to do for the use case thing to happen
+** Create new page with the user stories, and have more details (later add link on the project board backlog with the user stories)
 
 Markdown: https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
