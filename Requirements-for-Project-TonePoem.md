@@ -15,6 +15,8 @@
 
 
 ## System Requirements (more like the 'how' part of the program)
+* (SR-1) User will access the web app via a desktop or mobile browser
+
 * How the user can use the app
 
 # User Profiles (user profile does not mean another physical person but a role) -> not need to label
