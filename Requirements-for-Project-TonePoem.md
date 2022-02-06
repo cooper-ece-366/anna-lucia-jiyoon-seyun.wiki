@@ -2,6 +2,12 @@
 
 # Business Outcomes
 ## User Requirements ('what' part of the program)
+* (US-1) Website to elicit user to tag audio samples with an abstract adjective label
+* (US-2) Provide user with a finite list of adjectives to label audio
+* (US-3) Reveal literal description and information of the audio sample to the user after the audio sample is labelled
+* (US-4) MLP aspect, fun search / data visualization of already collected user labels of audio sample
+* (US-5) Open-source aspect so database can be used for machine learning applications
+ 
 
 * (Project Description: need a target, what the user wants the software to do, give examples of what it can do)
 * what the user can do with the program
