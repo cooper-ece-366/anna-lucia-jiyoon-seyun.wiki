@@ -19,7 +19,7 @@
 
 * How the user can use the app
 
-# User Profiles (user profile does not mean another physical person but a role) -> not need to label
+# User Profiles (Role)
 * System administrator
 * User/Labeler
 
