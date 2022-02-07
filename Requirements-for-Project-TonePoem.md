@@ -17,6 +17,7 @@
 * User/Labeler
 
 # Functional Requirements (take a scenario of general statement of user requirement, break it down to what it really means)
+* (FR-1) Requirement: From UR-1, the user will listen to the sound sample, and check the adjective that best describes the sample
 * Requirement: refer to user requirement<br>
 ** Assumption(s): every requirement should have an assumption (can correct or confirm) -> use case
 there is going to be lot of requirements so label them to track (create taxonomy)
