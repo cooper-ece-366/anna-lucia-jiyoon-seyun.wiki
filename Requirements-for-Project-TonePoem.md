@@ -34,13 +34,16 @@
 ** Assumption(s): The domain name is selected, owned, and configured for this app's use.<br>
 ** [Link to definition page](https://github.com/cooper-ece-366/anna-lucia-jiyoon-seyun/wiki/(US-1):-Purchase-the-Domain-Name)<br>
 * (UC-2): From FR-1, the user will click a button that will play a new audio sample and then provoke labeling.<br>
-* (UC-3): From FR-2, the user will first see a page with 6 general adjectives. After clicking the most suitable description, he or she would be given another set that specifies the audio sample.<br>
+* (UC-3): From FR-2, the user will first see a page with a small number of general adjectives. After clicking the most suitable description, he or she would be given another set that specifies the audio sample.<br>
 ** Assumption(s): The words on the lists are commonly used words or a dictionary with the definition is given to the user.<br>
 
 
 # User Stories
 * (US-1): From UC-1, purchase the domain name<br>
 * (US-2): From UC-1, configure domain name into the cloud provider of choice<br>
-* (US-3): From UC-2, Research and choose an open-source sound bank to take audio samples from<br>
+* (US-3): From UC-2, research and choose an open-source sound, well-documented bank (geotagged, with rich sound explanations) to take audio samples from<br>
+* (US-4): From UC-2, play randomized clips from the database on the webpage<br>
+* (US-5): From UC-3, find a thorough but non-repetitive list of adjectives, determine a hierarchy<br>
+* (US-6): From UC-3, create a GUI for navigation of the adjective tree 
 
 Markdown: https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
