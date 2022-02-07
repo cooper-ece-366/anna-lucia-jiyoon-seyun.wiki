@@ -28,10 +28,10 @@
 # Non-functional Requirements
 
 # Use Case
-* (UC-1): From FR-1, the user will go to the address https://tone-poem.com, choose sign-up to create their account and register, or choose log-in.<br>
+* (UC-1): From FR-1, the user will go to the address https://tonepoem.com, choose sign-up to create their account and register, or choose log-in.<br>
 ** Assumption(s): The domain name is selected, owned, and configured for this app's use.<br>
-* (UC-2): From FR-1, the user will click a button that will play a new audio sample and then provoke labeling
 ** [Link to definition page](https://github.com/cooper-ece-366/anna-lucia-jiyoon-seyun/wiki/(US-1):-Purchase-the-Domain-Name)<br>
+* (UC-2): From FR-1, the user will click a button that will play a new audio sample and then provoke labeling
 * (UC-2): From FR-2, the user will first see a page with 6 general adjectives. After clicking the most suitable description, he or she would be given another set that specifies the audio sample.
 ** Assumption(s): The words on the lists are commonly used words or a dictionary with the definition is given to the user.
 
