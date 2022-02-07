@@ -28,7 +28,7 @@ there is going to be lot of requirements so label them to track (create taxonomy
 # Use Case (functional req can be broken down into use case)
 * (UC-1): From FR-1, the user will go to the address https://tone-poem.com, choose sign-up to create their account and register or choose log-in.<br>
 ** Assumption(s): The domain name is selected, owned, and configured for this app's use.<br>
-** [Link to definition page]https://github.com/cooper-ece-366/anna-lucia-jiyoon-seyun/wiki/(US-1):-Purchase-the-Domain-Name<br>
+** [Link to definition page](https://github.com/cooper-ece-366/anna-lucia-jiyoon-seyun/wiki/(US-1):-Purchase-the-Domain-Name)<br>
 
 # User Stories (<AGILE BACKLOG>
 * (label), refer to use case -> what we need to do for the use case thing to happen
