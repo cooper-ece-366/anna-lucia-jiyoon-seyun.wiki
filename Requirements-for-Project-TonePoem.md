@@ -3,7 +3,7 @@
 # Business Outcomes
 ## User Requirements
 * (UR-1) Website to elicit users to tag audio samples with an abstract adjective label
-* (UR-2) Play 15 second audio sample to user
+* (UR-2) Play 15-second audio sample to the user
 * (UR-3) Provide the user with a finite list of adjectives to label audio
 * (UR-4) Reveal literal description and information of the audio sample to the user after the audio sample is labeled
 * (UR-5) MLP aspect, fun search/data visualization of already collected user labels of audio sample
@@ -17,27 +17,28 @@
 * System administrator
 * User/Labeler
 
-# Functional Requirements (take a scenario of general statement of user requirement, break it down to what it really means)
+# Functional Requirements
 * (FR-1) Requirement: From UR-1, the user will listen to the sound sample, and check the adjective that best describes the sample
-* Requirement: refer to user requirement<br>
-** Assumption(s): every requirement should have an assumption (can correct or confirm) -> use case
-there is going to be lot of requirements so label them to track (create taxonomy)
+* Requirement: refer to user requirement<be>
+
+* (FR-2) Requirement: From UR-3, the user would be given a list of adjectives in a hierarchical manner, starting from the largest pool to the specific description.<br>
+** (FR-1-A) Assumptions(s): Selections are presented in a clear manner so that they can be easily selected by the user.<br>
+
 
 # Non-functional Requirements
 
-# Use Case (functional req can be broken down into use case)
-* (UC-1): From FR-1, the user will go to the address https://tone-poem.com, choose sign-up to create their account and register or choose log-in.<br>
+# Use Case
+* (UC-1): From FR-1, the user will go to the address https://tone-poem.com, choose sign-up to create their account and register, or choose log-in.<br>
 ** Assumption(s): The domain name is selected, owned, and configured for this app's use.<br>
-* (UC-2): From FR-1, the user will click a button that will play a new audio sample and then provoke labelling
+* (UC-2): From FR-1, the user will click a button that will play a new audio sample and then provoke labeling
 ** [Link to definition page](https://github.com/cooper-ece-366/anna-lucia-jiyoon-seyun/wiki/(US-1):-Purchase-the-Domain-Name)<br>
+* (UC-2): From FR-2, the user will first see a page with 6 general adjectives. After clicking the most suitable description, he or she would be given another set that specifies the audio sample.
+** Assumption(s): The words on the lists are commonly used words or a dictionary with the definition is given to the user.
 
-# User Stories (<AGILE BACKLOG>
-* (label), refer to use case -> what we need to do for the use case thing to happen
+
+# User Stories
 * (US-1): From UC-1, purchase the domain name
-* (US-2): From UC-1, configure domain name into the cloud provide of choice
+* (US-2): From UC-1, configure domain name into the cloud provider of choice
 * (US-3): From UC-2, Research and choose an open-source sound bank to take audio samples from
-
-
-** Create new page with the user stories, and have more details (later add link on the project board backlog with the user stories)
 
 Markdown: https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
