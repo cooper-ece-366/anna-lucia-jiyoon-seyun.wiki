@@ -2,20 +2,24 @@
 
 # Business Outcomes
 ## User Requirements
-* (UR-1) Website to elicit users to tag audio samples with an abstract adjective label<br>
-* (UR-2) Play a 15-second audio sample to the user<br>
-* (UR-3) Provide the user with a finite list of adjectives to label audio<br>
-* (UR-4) Reveal literal description and information of the audio sample to the user after the audio sample is labeled<br>
-* (UR-5) MLP aspect, fun search/data visualization of already collected user labels of audio sample<br>
-* (UR-6) Open-source aspect to be used for machine learning applications<br>
+* (UR-1) Website to solicit users to tag a preexisting audio samples with an abstract adjective label <br>
+* (UR-2) Provide the user with a finite list of adjectives to label audio clips <br>
+* (UR-3) Give a unique and interesting visual representation of clips <br>
+* (UR-4) Reveal literal description and information of the audio sample to the user after the audio sample is labeled to create an engaging experience <br>
+* (UR-5) Data visualization of already collected user labels of audio sample <br>
+* (UR-6) Open-source aspect to allow dataset to be downloaded for use with machine learning applications <br>
+* (UR-7) Allow users to search clips with tags from other users (i.e. clip most commonly tagged for each label) <br>
+* (UR-8) Personalized analytics for individual users according to preferences <br>
 
 ## System Requirements
 * (SR-1) User will access the web app via a desktop or mobile browser<br>
 * (SR-2) User can label the sound sample via clicking buttons on the application<br>
 
 # User Profiles
-* System administrator<br>
-* User/Labeler<br>
+* System administrator <br>
+* User/Labeler <br>
+* User/Searcher <br>
+* Researcher <br>
 
 # Functional Requirements
 * (FR-1) Requirement: From UR-1, the user will listen to the sound sample, and check the adjective that best describes the sample<br>
