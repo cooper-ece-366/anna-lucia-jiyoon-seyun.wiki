@@ -19,14 +19,12 @@
 
 * How the user can use the app
 
-# User Profiles (Role)
+# User Profiles
 * System administrator
 * User/Labeler
 
-* Types of user
-
 # Functional Requirements (take a scenario of general statement of user requirement, break it down to what it really means)
-* Requirement: refer to user requirement
+* Requirement: refer to user requirement<br>
 ** Assumption(s): every requirement should have an assumption (can correct or confirm) -> use case
 there is going to be lot of requirements so label them to track (create taxonomy)
 
