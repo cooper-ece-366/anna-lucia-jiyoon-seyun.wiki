@@ -50,5 +50,8 @@
 * (US-6): From UC-3, create a GUI for navigation of the adjective tree 
 * (US-7): From UC-3, crawl a large number of adjectives and their corresponding definitions from the internet to present to user to choose from
 * (US-8): From UC-4, after each user chooses the adjectives for the sound, store their answers to compute statistics. 
+* (US-9): From UC-4, develop a visually pleasing representation of sounds
+* (US-10): From UC-4, find some way of determining primary components of audio clips to extrapolate patterns in abstract identification
+* (US-11): From UC-4, develop search functionality for user databases
 
 Markdown: https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
