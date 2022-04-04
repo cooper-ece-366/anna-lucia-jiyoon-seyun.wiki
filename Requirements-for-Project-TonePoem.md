@@ -42,27 +42,27 @@
 * (UC-4): From FR-3, after each user chooses the adjectives for the sound, he/she can choose to view the distribution of adjectives chosen by other users for the audio sample. 
 
 # User Stories
-* (US-0): Initialization. The navigation bar is created, and page routing is completed.<be>
-** Update (04/03): To run it with the same version when installing, do npm install react-router-dom@5 (NOT JUST npm install react-router-dom)
-** Update (04/04): This portion has been pushed to the main branch. Please pull it down.
+* (US-0): Initialization. The navigation bar is created, and page routing is completed. <br>
+** Update (04/03): To run it with the same version when installing, do npm install react-router-dom@5 (NOT JUST npm install react-router-dom) <br>
+** Update (04/04): This portion has been pushed to the main branch. Please pull it down. <br>
 * (US-1): From UC-1, purchase the domain name<br>
 * (US-2): From UC-1, configure domain name into the cloud provider of choice<br>
 * (US-3): From UC-2, research and choose an open-source sound, well-documented bank (geotagged, with rich sound explanations) to take audio samples from<br>
 * (US-4): From UC-2, play randomized clips from the database on the webpage<br>
 * (US-5): From UC-3, find a thorough but non-repetitive list of adjectives, determine a hierarchy<br>
-* (US-6): From UC-3, create a GUI for navigation of the adjective tree 
+* (US-6): From UC-3, create a GUI for navigation of the adjective tree  <br>
 ** (US-6-A): Create a pie chart that differentiates in size based on the number of people who have selected each adjective. <br>
 ** (US-6-B): Add event listener to each sector of the pie chart for the users to select a descriptive adjective. <br>
-** (US-6-C): Make the event listener to direct to more specified list of adjectives (or refresh the pie chart)
+** (US-6-C): Make the event listener to direct to more specified list of adjectives (or refresh the pie chart) <br>
 ** (US-6-D): Disable piechart toolkit (the hover value) or change it to represent the number of people (or percentage) who selected each adjective group. <br>
-** (US-6-E): Change the adjectives on the pie chart to reflect the compiled adjective list.
-** (US-6-F): Modify the code to reflect the information specific to the sound
+** (US-6-E): Change the adjectives on the pie chart to reflect the compiled adjective list. <br>
+** (US-6-F): Modify the code to reflect the information specific to the sound. <br>
 * (US-7): From UC-3, crawl a large number of adjectives and their corresponding definitions from the internet to present to user to choose from
 * (US-8): From UC-4, after each user chooses the adjectives for the sound, store their answers to compute statistics. 
 * (US-9): From UC-4, develop a visually pleasing representation of sounds
 * (US-10): From UC-4, find some way of determining primary components of audio clips to extrapolate patterns in abstract identification
-* (US-11): From UC-4, develop search functionality for user databases
-** (US-11-A): Organize database that gives a distinct ID to each sound (and have field containing the link to the sound and how many ppl selected each adjective)
-** (US-11-B): Connect database server to tonepoem-service
+* (US-11): From UC-4, develop search functionality for user databases <br>
+** (US-11-A): Organize database that gives a distinct ID to each sound (and have field containing the link to the sound and how many ppl selected each adjective) <br>
+** (US-11-B): Connect database server to tonepoem-service <br>
 
 Markdown: https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
