@@ -26,4 +26,4 @@
 
 * SEYUN-US-3<br>
 ** (04/11): Getting proxy error when trying to play music on the website. Firefox seemed to work better but it still does not play the music.
-*** NOTES : Demo React version doesn't support loading data from the server. Look into issues regarding playing audio on React with DOM. 
+** NOTES : Demo React version doesn't support loading data from the server. Look into issues regarding playing audio on React with DOM. 
