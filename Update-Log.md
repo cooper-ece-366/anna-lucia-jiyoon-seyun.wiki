@@ -9,7 +9,7 @@
 ** (04/04): Merged SEYUN-US-3 branch with main after Jiyoon's push.
 
 * SEYUUN-US-3<br>
-** (04/08): Displaying audio play interface on multi-page 
+** (04/08): Display audio interface to Explore page
 
 * LUCIA-US-12<br>
 ** (04/11): Google login button works on front end, next steps are saving users accounts and connecting with backend
@@ -23,3 +23,6 @@
 
 * LUCIA-US-12<br>
 ** (04/11): Google login button doesn't work on chrome due to restrictions, this will be solved with backend, works on edge and firefox
+
+* SEYUN-US-3<br>
+** (04/11): Getting proxy error when trying to play music on the website. Firefox seemed to work better but it still does not play the music. 
