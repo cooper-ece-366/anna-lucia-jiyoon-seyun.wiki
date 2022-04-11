@@ -25,4 +25,5 @@
 ** (04/11): Google login button doesn't work on chrome due to restrictions, this will be solved with backend, works on edge and firefox
 
 * SEYUN-US-3<br>
-** (04/11): Getting proxy error when trying to play music on the website. Firefox seemed to work better but it still does not play the music. 
+** (04/11): Getting proxy error when trying to play music on the website. Firefox seemed to work better but it still does not play the music.
+*** NOTES : Demo React version doesn't support loading data from the server. Look into issues regarding playing audio on React with DOM. 
