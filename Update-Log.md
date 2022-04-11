@@ -8,6 +8,6 @@
 # Notifications
 ** (04/03): To run it with the same version when installing, do npm install react-router-dom@5 (NOT JUST npm install react-router-dom). Or just npm install and it will work <br>
 
-## Errors to 
+## Errors to Address
 * JIYOON-US-6<br>
 ** (04/11): I am getting a warning in the charts, saying that it is failing the parse source map. It seems like there is no error on the chart itself. If anyone is able to solve the issue or knows about it please let me know.
