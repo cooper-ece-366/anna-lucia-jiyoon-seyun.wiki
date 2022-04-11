@@ -11,9 +11,15 @@
 * SEYUUN-US-3<br>
 ** (04/08): Displaying audio play interface on multi-page 
 
+* LUCIA-US-12<br>
+** (04/11): Google login button works on front end, next steps are saving users accounts and connecting with backend
+
 # Notifications
 ** (04/03): To run it with the same version when installing, do npm install react-router-dom@5 (NOT JUST npm install react-router-dom). Or just npm install and it will work <br>
 
 ## Errors to Address
 * JIYOON-US-6<br>
 ** (04/11): I am getting a warning in the charts, saying that it is failing the parse source map. It seems like there is no error on the chart itself. If anyone is able to solve the issue or knows about it please let me know.
+
+* LUCIA-US-12<br>
+** (04/11): Google login button doesn't work on chrome due to restrictions, this will be solved with backend, works on edge and firefox
