@@ -5,6 +5,12 @@
 * JIYOON-US-6<br>
 ** (04/06): The version has been pushed to the main branch. The navigation bar is working, and a placeholder pie chart exists on link: localhost:3000/info.
 
+* SEYUN-US-3<br>
+** (04/04): Merged SEYUN-US-3 branch with main after Jiyoon's push.
+
+* SEYUUN-US-3<br>
+** (04/08): Displaying audio play interface on multi-page 
+
 # Notifications
 ** (04/03): To run it with the same version when installing, do npm install react-router-dom@5 (NOT JUST npm install react-router-dom). Or just npm install and it will work <br>
 
