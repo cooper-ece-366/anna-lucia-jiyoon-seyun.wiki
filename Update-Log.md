@@ -1,4 +1,7 @@
 # Updates
+* SEYUN-US-3-C<br>
+** (04/017): Audio file now plays on the web app. Used ReactPlayer. Install npm install react-player
+
 * JIYOON-US-0<br>
 ** (04/04): This portion has been pushed to the main branch. Please pull it down.<br>
 
