@@ -1,6 +1,9 @@
 # Updates
+* JIYOON-US-6<br>
+** (04/25): Figured out how to make the pie chart update based on clicking. Changed to function format. Will merge onto Seyun's page (frontend perspective) after reflecting on the adjective list. Need to discuss whether to use a database for the list itself or just use a hard-code dictionary. <br>
+
 * SEYUN-US-3-C<br>
-** (04/017): Audio file now plays on the web app. Used ReactPlayer. Install npm install react-player
+** (04/17): Audio file now plays on the web app. Used ReactPlayer. Install npm install react-player<br>
 
 * JIYOON-US-0<br>
 ** (04/04): This portion has been pushed to the main branch. Please pull it down.<br>
@@ -21,6 +24,9 @@
 ** (04/03): To run it with the same version when installing, do npm install react-router-dom@5 (NOT JUST npm install react-router-dom). Or just npm install and it will work <br>
 
 ## Errors to Address
+* JIYOON-GEN<br>
+** (04/25): Noticed that I don't need react-dom on every single page. Will clean that up after pie chart page is completed. (This does not affect the functionality of the app)
+
 * JIYOON-US-6<br>
 ** (04/11): I am getting a warning in the charts, saying that it is failing the parse source map. It seems like there is no error on the chart itself. If anyone is able to solve the issue or knows about it please let me know.
 
