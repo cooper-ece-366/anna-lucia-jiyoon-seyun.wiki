@@ -1,4 +1,7 @@
 # Updates
+* SEYUN-US-3-D<br>
+** (04/25): All buttons for audio player works as intended. Audio file has to be stored under public directory. Need to decide on how to store audio files but it is not urgent. Next step is to merge with Jiyoon's pie chart to main branch and list of adjectives next to the audio player. Also testing needs to be done for audio player.  
+
 * JIYOON-US-6<br>
 ** (04/25): Figured out how to make the pie chart update based on clicking. Changed to function format. Will merge onto Seyun's page (frontend perspective) after reflecting on the adjective list. Need to discuss whether to use a database for the list itself or just use a hard-code dictionary. <br>
 
