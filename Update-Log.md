@@ -1,4 +1,7 @@
 # Updates
+* LUCIA-US-12<br>
+** (04/28): Stable merge to main
+
 * SEYUN-US-3-D<br>
 ** (04/25): All buttons for audio player works as intended. Audio file has to be stored under public directory. Need to decide on how to store audio files but it is not urgent. Next step is to merge with Jiyoon's pie chart to main branch and list of adjectives next to the audio player. Also testing needs to be done for audio player.  
 
