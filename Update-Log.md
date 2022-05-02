@@ -1,5 +1,5 @@
 # Updates
-* LUCIA-US-12<br>
+* LUCIA-US-12-E<br>
 ** (04/28): Stable merge to main
 
 * SEYUN-US-3-D<br>
