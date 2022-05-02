@@ -28,6 +28,7 @@
 
 # Notifications
 ** (04/03): To run it with the same version when installing, do npm install react-router-dom@5 (NOT JUST npm install react-router-dom). Or just npm install and it will work <br>
+** (04/18): To use Mongo database, bring up docker with docker-compose up.
 
 ## Errors to Address
 * JIYOON-GEN<br>
