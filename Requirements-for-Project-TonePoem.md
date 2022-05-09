@@ -48,7 +48,7 @@
 * (US-1): From UC-1, purchase the domain name<br>
 * (US-2): From UC-1, configure domain name into the cloud provider of choice<br>
 * (US-3): From UC-2, research and choose an open-source sound, well-documented bank (geotagged, with rich sound explanations) to take audio samples from<br>
-* (US-4): From UC-2, play randomized clips from the database on the webpage<br>
+* (US-4): From UC-2, play clips from the database on the webpage<br>
 * (US-5): From UC-3, find a thorough but non-repetitive list of adjectives, determine a hierarchy<br>
 * (US-6): From UC-3, create a GUI for navigation of the adjective tree  <br>
 ** (US-6-A): Create a pie chart that differentiates in size based on the number of people who have selected each adjective. <br>
