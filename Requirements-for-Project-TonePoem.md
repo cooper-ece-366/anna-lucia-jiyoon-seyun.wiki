@@ -1,8 +1,10 @@
 [<Back to wiki top<](https://github.com/cooper-ece-366/anna-lucia-jiyoon-seyun/wiki)
 
-# Business Outcomes
-## User Requirements
+# TonePoem Wiki 
+
+## Business Outcomes
 ![](https://github.com/cooper-ece-366/anna-lucia-jiyoon-seyun/blob/main/tonepoem2.drawio.png)
+### User Requirements
 * (UR-1) Website to solicit users to tag a preexisting audio samples with an abstract adjective label <br>
 * (UR-2) Provide the user with a finite list of adjectives to label audio clips <br>
 * (UR-3) Give a unique and interesting visual representation of clips <br>
@@ -13,24 +15,24 @@
 * (UR-8) Personalized analytics for individual users according to preferences <br>
 * (UR-9) Provide the user a distribution of adjectives chosen by other users. <br> 
 
-## System Requirements
+### System Requirements
 * (SR-1) User will access the web app via a desktop or mobile browser<br>
 * (SR-2) User can label the sound sample via clicking buttons on the application<br>
 
-# User Profiles
+### User Profiles
 * User/Labeler (login required) <br>
 * User/Searcher (login not required) <br>
 
-# Functional Requirements
+### Functional Requirements
 * (FR-1) Requirement: From UR-1, the user will listen to the sound sample, and check the adjective that best describes the sample<br>
 * (FR-2) Requirement: From UR-3, the user would be given a list of adjectives in a hierarchical manner, starting from the largest pool to the specific description.<br>
 ** (FR-1-A) Assumptions(s): Selections are presented in a clear manner so that they can be easily selected by the user.<br>
 * (FR-3) Requirement: From UR-9, the user will be presented with a distribution of adjectives selected by other users for reference. <br>
 
 
-# Non-functional Requirements
+## Non-functional Requirements
 
-# Use Case
+### Use Case
 * (UC-1): From FR-1, the user will go to the address https://tonepoem.com, choose sign-up to create their account and register, or choose log-in.<br>
 ** Assumption(s): The domain name is selected, owned, and configured for this app's use.<br>
 ** [Link to definition page](https://github.com/cooper-ece-366/anna-lucia-jiyoon-seyun/wiki/(US-1):-Purchase-the-Domain-Name)<br>
@@ -39,7 +41,7 @@
 ** Assumption(s): The words on the lists are commonly used words or a dictionary with the definition is given to the user.<br>
 * (UC-4): From FR-3, after each user chooses the adjectives for the sound, he/she can choose to view the distribution of adjectives chosen by other users for the audio sample. 
 
-# User Stories
+### User Stories
 * (US-0): Initialization. The navigation bar is created, and page routing is completed. <br>
 ** Update (04/03): To run it with the same version when installing, do npm install react-router-dom@5 (NOT JUST npm install react-router-dom) <br>
 ** Update (04/04): This portion has been pushed to the main branch. Please pull it down. <br>
