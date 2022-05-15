@@ -1,4 +1,7 @@
 # Updates
+* ANNA-US-4<br>
+** (5/14) Update adjectives list on MongoDB
+
 * LUCIA-US-12-E<br>
 ** (04/28): Stable merge to main
 
