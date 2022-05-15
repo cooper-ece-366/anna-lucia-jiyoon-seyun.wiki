@@ -48,10 +48,10 @@
 * (US-1): From UC-1, purchase the domain name<br>
 * (US-2): From UC-1, configure domain name into the cloud provider of choice<br>
 * (US-3): From UC-2, research and choose an open-source sound, well-documented bank (geotagged, with rich sound explanations) to take audio samples from<br>
-** (SEYUN US-3-A) Find audio data <br>
-** (SEYUN US-3-C) Design audio play interface (pause, play, forward, backward)<br>
-** (SEYUN US-3-D) Audio player interface complete with play, forward, backward buttons<br>
-** (SEYUN US-3-E) Unit test audio player. If user clicks skip buttons, the audio should change.<br>
+** (US-3-A) Find audio data <br>
+** (US-3-C) Design audio play interface (pause, play, forward, backward)<br>
+** (US-3-D) Audio player interface complete with play, forward, backward buttons<br>
+** (US-3-E) Unit test audio player. If user clicks skip buttons, the audio should change.<br>
 * (US-4): From UC-2, play clips from the database on the webpage<br>
 * (US-5): From UC-3, find a thorough but non-repetitive list of adjectives, determine a hierarchy<br>
 * (US-6): From UC-3, create a GUI for navigation of the adjective tree  <br>
@@ -68,5 +68,17 @@
 * (US-11): From UC-4, develop search functionality for user databases <br>
 ** (US-11-A): Organize database that gives a distinct ID to each sound (and have field containing the link to the sound and how many ppl selected each adjective) <br>
 ** (US-11-B): Connect database server to tonepoem-service <br>
+* (US-12): From UC-1, setup social login. <br>
+** (US-12-A): Clean up back end
+** (US-12-B): Google social login on frontend. <br>
+** (US-12-C): Social login on the backend. <br>
+** (US-12-D): Create mongodb handler and start mongo server for storing users. <br>
+** (US-12-E): Create user handler for storing and verifying user login. <br>
+** (US-12-F): Set up authorization header for api requests. <br>
+** (US-12-G): Frontend login authorization and logout. <br>
+* (US-13):  From UC-1, Wireframing and website details. <br>
+** (US-13-A): More info page. <br>
+** (US-13-B): Generate project citations. <br>
+** (US-13-C): Add links to other resources. <br>
 
 Markdown: https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
