@@ -18,10 +18,8 @@
 * (SR-2) User can label the sound sample via clicking buttons on the application<br>
 
 # User Profiles
-* System administrator <br>
-* User/Labeler <br>
-* User/Searcher <br>
-* Researcher <br>
+* User/Labeler (login required) <br>
+* User/Searcher (login not required) <br>
 
 # Functional Requirements
 * (FR-1) Requirement: From UR-1, the user will listen to the sound sample, and check the adjective that best describes the sample<br>
