@@ -48,6 +48,10 @@
 * (US-1): From UC-1, purchase the domain name<br>
 * (US-2): From UC-1, configure domain name into the cloud provider of choice<br>
 * (US-3): From UC-2, research and choose an open-source sound, well-documented bank (geotagged, with rich sound explanations) to take audio samples from<br>
+** (SEYUN US-3-A) Find audio data 
+** (SEYUN US-3-C) Design audio play interface (pause, play, forward, backward)
+** (SEYUN US-3-D) Audio player interface complete with play, forward, backward buttons
+** (SEYUN US-3-E) Unit test audio player. If user clicks skip buttons, the audio should change.
 * (US-4): From UC-2, play clips from the database on the webpage<br>
 * (US-5): From UC-3, find a thorough but non-repetitive list of adjectives, determine a hierarchy<br>
 * (US-6): From UC-3, create a GUI for navigation of the adjective tree  <br>
