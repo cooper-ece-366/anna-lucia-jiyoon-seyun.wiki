@@ -1,4 +1,7 @@
 # Updates
+* ANNA-US-13<br>
+** Stable merge of "learn more" page with main
+
 * ANNA-US-4<br>
 ** (5/14) Update adjectives list on MongoDB
 
