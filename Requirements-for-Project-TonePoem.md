@@ -9,6 +9,8 @@ This application will allow users to label audio samples based on the mood/feeli
 ### Figure 1: Use Case UML Diagram
 ![](https://github.com/cooper-ece-366/anna-lucia-jiyoon-seyun/blob/main/ClassHierarchyDiagram.drawio.png)
 ### Figure 2: Class Hierarchy UML Diagram
+![](https://github.com/cooper-ece-366/anna-lucia-jiyoon-seyun/blob/main/SequenceDiagram.drawio.png)
+### Figure 3: Sequence UML Diagram
 ### User Requirements
 * (UR-1) Website to solicit users to tag a preexisting audio samples with an abstract adjective label <br>
 * (UR-2) Provide the user with a finite list of adjectives to label audio clips <br>
