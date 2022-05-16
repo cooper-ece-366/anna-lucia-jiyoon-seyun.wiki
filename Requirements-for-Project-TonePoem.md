@@ -5,7 +5,7 @@
 ## Business Outcomes
 This application will allow users to label audio samples based on the mood/feeling evoked by the audio. The goal of the project is to create a classified database of sounds with abstract labels which can be used in further machine learning applications and allow users to explore the database.
 
-![](https://github.com/cooper-ece-366/anna-lucia-jiyoon-seyun/blob/main/tonepoem2.drawio.png)
+![](https://github.com/cooper-ece-366/anna-lucia-jiyoon-seyun/blob/main/UseCaseDiagram.drawio.png)
 ### User Requirements
 * (UR-1) Website to solicit users to tag a preexisting audio samples with an abstract adjective label <br>
 * (UR-2) Provide the user with a finite list of adjectives to label audio clips <br>
